@@ -1,0 +1,9 @@
+{
+  "name": "dev-tools",
+  "description": "Handy shortcuts",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alex Tsepsetis",
+    "email": "alex.tsepetis@discuss.io"
+  }
+}
